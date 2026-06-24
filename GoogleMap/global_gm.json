@@ -1,0 +1,45 @@
+{
+    "base_url": "https://rahulshettyacademy.com",
+    "key": "qaclick123",
+    "place_id": "5bfd5f916d74447a3dc17ae54f243043",
+    "status": "OK",
+    "scope": "APP",
+    "address": "70 Summer walk, USA",
+    "updated": true,
+    "update_message": "Address successfully updated",
+    "update_status": null,
+    "update_verified": true,
+    "verified_updated_place": {
+        "location": {
+            "latitude": "-38.383494",
+            "longitude": "33.427362"
+        },
+        "accuracy": "50",
+        "name": "BajajFinSer",
+        "phone_number": "(+91) 983 893 3937",
+        "address": "70 Summer walk, USA",
+        "types": "shoe park,shop",
+        "website": "http://google.com",
+        "language": "French-IN"
+    },
+    "verified_address": "70 Summer walk, USA",
+    "deleted": true,
+    "deleted_place_id": "5bfd5f916d74447a3dc17ae54f243043",
+    "delete_status": "OK",
+    "retrieved_place": {
+        "location": {
+            "latitude": "-38.383494",
+            "longitude": "33.427362"
+        },
+        "accuracy": "50",
+        "name": "BajajFinSer",
+        "phone_number": "(+91) 983 893 3937",
+        "address": "29, side layout, cohen 09",
+        "types": "shoe park,shop",
+        "website": "http://google.com",
+        "language": "French-IN"
+    },
+    "get_status": "Retrieved successfully",
+    "deletion_verified": true,
+    "deleted_place_verification_status": "404 - Not Found"
+}
